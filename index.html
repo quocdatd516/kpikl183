@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KPI Kết luận số 183-KL/BCĐTW - Bộ 11 Biểu Theo Dõi (Xã Sơn Thủy)</title>
+  <style>
+    :root{
+      --bg:#0f172a;          /* slate-900 */
+      --panel:#111827ee;     /* gray-900 */
+      --muted:#94a3b8;       /* slate-400 */
+      --accent:#22c55e;      /* green-500 */
+      --accent2:#06b6d4;     /* cyan-500 */
+      --warn:#f59e0b;        /* amber-500 */
+      --danger:#ef4444;      /* red-500 */
+      --card:#0b1225;        /* deep navy */
+      --ring:#1f2937;        /* gray-800 */
+      --ink:#e5e7eb;         /* gray-200 */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";
+      color:var(--ink);
+      background: radial-gradient(80vw 80vh at 20% 10%, #0b1225 0%, #0a0e1a 40%, #060913 100%);
+    }
+    .container{
+      max-width:1200px;
+      margin:24px auto;
+      padding:16px;
+    }
+    .hero{
+      border:1px solid var(--ring);
+      background: linear-gradient(180deg, rgba(17,24,39,0.75), rgba(17,24,39,0.55));
+      backdrop-filter: blur(6px);
+      border-radius:18px;
+      padding:20px;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.35);
+    }
+    h1{margin:0 0 6px;font-size:26px;letter-spacing:.3px}
+    .sub{color:var(--muted);font-size:14px;margin-top:4px}
+    .grid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:16px;
+      align-items:stretch;
+    }
+    .card{
+      border:1px solid var(--ring);
+      background:linear-gradient(180deg, rgba(11,18,37,.9), rgba(7,12,23,.9));
+      border-radius:16px;
+      padding:14px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.25);
+    }
+    .row{display:flex;gap:10px;flex-wrap:wrap}
+    .input{
+      display:flex;flex-direction:column;gap:6px;min-width:180px;flex:1;
+    }
+    label{font-size:13px;color:var(--muted)}
+    input,select,textarea{
+      background:#0a132a;
+      color:var(--ink);
+      border:1px solid #1f2a44;
+      border-radius:10px;
+      padding:10px 12px;
+      outline:none;
+      transition:.15s border ease;
+      width:100%;
+    }
+    input:focus,select:focus,textarea:focus{border-color:#334a7d;box-shadow:0 0 0 3px rgba(51,74,125,.25)}
+    .pill{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:8px 12px;border-radius:999px;font-size:13px;border:1px solid var(--ring);
+      background:#0a132a
+    }
+    .pill strong{color:#fff}
+    .tabs{
+      margin-top:16px;display:flex;flex-wrap:wrap;gap:8px
+    }
+    .tab{
+      border:1px solid var(--ring);color:var(--ink);background:#0a132a;
+      border-radius:999px;padding:8px 12px;font-size:13px;
+      cursor:pointer;user-select:none
+    }
+    .tab.active{background:linear-gradient(90deg, #0ea5e9, #22c55e);color:#04121d;font-weight:700}
+    .panel{
+      margin-top:14px;border:1px solid var(--ring);
+      border-radius:14px;overflow:hidden
+    }
+    table{width:100%;border-collapse:collapse}
+    th,td{border-bottom:1px dashed #233153;padding:10px 8px;text-align:left;font-size:14px;vertical-align:top}
+    th{color:#cbd5e1;background:#0e162f;position:sticky;top:0}
+    .toolbar{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;padding:10px;border-bottom:1px solid var(--ring);background:#0c142b}
+    .btn{
+      appearance:none;border:none;border-radius:12px;padding:10px 12px;font-weight:600;
+      background:linear-gradient(90deg,#22c55e,#06b6d4);color:#03111b;cursor:pointer
+    }
+    .btn.secondary{background:#111827;color:#e5e7eb;border:1px solid var(--ring)}
+    .tag{font-size:12px;padding:4px 8px;border-radius:999px;background:#0a132a;border:1px solid #203252;color:#9fb3d1}
+    .ok{color:#22c55e}
+    .warn{color:var(--warn)}
+    .bad{color:var(--danger)}
+    .foot{margin-top:10px;color:#8aa0c4;font-size:12px}
+    .kpi{font-weight:700}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>KPI KL 183-KL/BCĐTW – Bộ 11 Biểu theo dõi thực hiện (Đảng ủy xã Sơn Thủy)</h1>
+      <div class="sub">Phục vụ theo dõi Kết luận <strong>183-KL/TW (01/8/2025)</strong>, <strong>186-KL/TW (29/8/2025)</strong> và <strong>02-KH/BCĐTW (19/6/2025)</strong>. Nhập số liệu tại <em>Thông tin chung</em> để tự động liên kết sang các Biểu.</div>
+    </div>
+
+    <div class="grid" id="top-grid">
+      <div class="card">
+        <h3 style="margin:4px 0 10px">Thông tin chung (liên kết logic cho 11 biểu)</h3>
+        <div class="row">
+          <div class="input">
+            <label>Đơn vị/Báo cáo cho địa bàn</label>
+            <input id="unitName" value="Xã Sơn Thủy" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Định biên được giao</label>
+            <input type="number" id="staffQuota" value="80" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Biên chế thực tế</label>
+            <input type="number" id="staffActual" value="62" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Hồ sơ TTHC đã tiếp nhận (9T/2025)</label>
+            <input type="number" id="tthcTotal" value="1140" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Hồ sơ đã giải quyết</label>
+            <input type="number" id="tthcResolved" value="1096" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Hồ sơ giải quyết trước hạn</label>
+            <input type="number" id="tthcEarly" value="1084" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Hồ sơ trễ hạn</label>
+            <input type="number" id="tthcLate" value="12" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Thanh toán trực tuyến (số giao dịch)</label>
+            <input type="number" id="epay" value="1140" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Hồ sơ khai thác từ CSDL Dân cư</label>
+            <input type="number" id="csdlDcCases" value="272" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Tài liệu phát sinh từ 01/7/2025 đã đính kèm tệp (%)</label>
+            <input type="number" id="attachRate" value="98.33" step="0.01" oninput="recalcAll()">
+          </div>
+          <div class="input">
+            <label>Tài liệu lưu trữ lịch sử đã số hoá (%)</label>
+            <input type="number" id="archiveScanRate" value="1" step="0.01" oninput="recalcAll()">
+          </div>
+        </div>
+        <div class="row" style="margin-top:8px">
+          <span class="pill"><span class="tag">Tỷ lệ giải quyết</span> <strong id="kpiSolve">—</strong></span>
+          <span class="pill"><span class="tag">Đúng/Trước hạn</span> <strong id="kpiOnTime">—</strong></span>
+          <span class="pill"><span class="tag">Thanh toán trực tuyến</span> <strong id="kpiEpay">—</strong></span>
+          <span class="pill"><span class="tag">Tỷ lệ biên chế </span> <strong id="kpiStaff">—</strong></span>
+        </div>
+        <div class="foot">Các KPI này tự động chảy vào các Biểu 1, 2, 3, 5, 7, 9, 10, 11.</div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:4px 0 10px">Hành động nhanh</h3>
+        <div class="two-col">
+          <button class="btn" onclick="exportAll()">Tải tất cả Biểu (Excel *.xls)</button>
+          <button class="btn secondary" onclick="resetAll()">Đặt lại dữ liệu mẫu</button>
+          <button class="btn secondary" onclick="window.print()">In / Lưu PDF</button>
+          <div class="pill"><span class="tag">Chuẩn dữ liệu</span> Bản demo dùng công thức trong trình duyệt, xuất Excel theo từng bảng.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs" id="tabs"></div>
+    <div id="panels"></div>
+  </div>
+
+  <script>
+    /*************** Helpers ***************/
+    const fmtPct = (num) => isFinite(num) ? (Math.round(num * 10000) / 100) + '%' : '—';
+    const safeNum = (v) => {
+      const n = parseFloat(v);
+      return isFinite(n) ? n : 0;
+    };
+    const byId = (id) => document.getElementById(id);
+
+    function percent(part, total){
+      part = safeNum(part); total = safeNum(total);
+      if(total <= 0) return 0;
+      return (part/total);
+    }
+
+    function exportTableToExcel(tableId, filename='export.xls'){
+      const table = document.getElementById(tableId);
+      if(!table){ alert('Không tìm thấy bảng: ' + tableId); return; }
+      const html = '\\ufeff' + table.outerHTML.replace(/<input [^>]*value="([^"]*)"[^>]*>/g, '$1');
+      const blob = new Blob([html], {type: 'application/vnd.ms-excel'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function exportAll(){
+      // Loop each table having data-excel attribute
+      document.querySelectorAll('table[data-excel]').forEach((tbl, idx)=>{
+        exportTableToExcel(tbl.id, tbl.getAttribute('data-excel') || 'Bieu_' + (idx+1) + '.xls');
+      });
+    }
+
+    function resetAll(){
+      // Reset to demo values matching the header defaults
+      const defaults = {
+        unitName:'Xã Sơn Thủy',
+        staffQuota:80, staffActual:62,
+        tthcTotal:1140, tthcResolved:1096, tthcEarly:1084, tthcLate:12,
+        epay:1140, csdlDcCases:272, attachRate:98.33, archiveScanRate:1
+      };
+      Object.entries(defaults).forEach(([k,v])=>{ const el = byId(k); if(el){ el.value = v; }});
+      // Clear free-form textareas (notes)
+      document.querySelectorAll('textarea').forEach(t=>{ if(!t.dataset.preserve) t.value=''; });
+      recalcAll();
+    }
+
+    /*************** Panels definition ***************/
+    const BIU = [
+      { no:1, title:'Biểu 1 – Khắc phục tồn tại, hạn chế (ƯKTW)', cols:[
+        'TT','Tồn tại, hạn chế','Phân công/Văn bản','KQ khắc phục – Đã hoàn thành (X)',
+        'KQ khắc phục – Đang triển khai (%)','Khó khăn, vướng mắc','Đề xuất, kiến nghị'
+      ], rows:[
+        ['1','Rà soát thống nhất TTHC và DVCTT; đồng bộ dữ liệu giữa các hệ thống',
+         'Quyết định số .../QĐ/ĐU (ngày .../..../2025)',
+         '', '{auto:solveRate}', 'Khai thác CSDL dân cư còn hạn chế', 'Bổ sung nhân sự & hoàn thiện phần mềm'],
+        ['2','Ban hành quy trình nội bộ; cấu hình đầy đủ biểu mẫu trên Hệ thống',
+         'Quy định số ...-QĐ/ĐU (.../..../2025)',
+         '', '98', 'Chuyển tiếp hồ sơ chuyên ngành chưa đồng bộ', 'Đồng bộ liên thông giữa cấp huyện – xã'],
+        ['3','Rà soát, bố trí cán bộ tiếp nhận/giải quyết TTHC đúng chuyên môn',
+         'Quyết định số .../QĐ/ĐU (.../..../2025)',
+         '', '{auto:staffRate}', 'Thiếu nhân lực chuyên môn trọng yếu', 'Bổ sung biên chế theo vị trí việc làm']
+      ]},
+      { no:2, title:'Biểu 2 – Thực hiện Kế hoạch 56-KH/BCĐ (tổng kết NQ18)', cols:[
+        'TT','Tên nhiệm vụ được giao','Văn bản lãnh đạo/chỉ đạo','Đã hoàn thành (X)','Đang triển khai (%)','Dự kiến thời gian HT','Khó khăn','Đề xuất'
+      ], rows:[
+        ['9','Sắp xếp, bố trí cán bộ; hoàn thành chế độ chính sách','KL 186-KL/TW (29/8/2025); QĐ .../QĐ/ĐU','X','','','', ''],
+        ['10','Hoàn thành số hóa tài liệu của các cơ quan, đơn vị','CV ...-CV/ĐU (31/7/2025)','', '{auto:archiveScanRate}', '','Nguồn lực hạn chế','Hỗ trợ kinh phí số hóa'],
+        ['11','Bố trí trụ sở, trang thiết bị, điều kiện đảm bảo','QĐ .../QĐ/ĐU (.../..../2025)','','90','', '','Hoàn thiện nhà công vụ'],
+        ['25','Đẩy mạnh CĐS, số hóa tài liệu, thanh toán trực tuyến','KL 183-KL/TW; KH 02-KH/BCĐTW','X','','','', '']
+      ]},
+      { no:3, title:'Biểu 3 – Thực hiện 02-KH/BCĐTW (KHCN, đổi mới sáng tạo, CĐS)', cols:[
+        'TT','Tên nhiệm vụ','Văn bản chỉ đạo','Đã hoàn thành (X)','Đang triển khai (%)','Dự kiến HT','Khó khăn','Đề xuất'
+      ], rows:[
+        ['1','100% TTHC đồng bộ, thống nhất trên Hệ thống thông tin','Văn phòng UBND tỉnh ...','', '{auto:solveRate}', '', '', ''],
+        ['5','Duy trì, cung cấp hiệu quả 25 DVCTT toàn trình trên Cổng DVCQG','KL 183-KL/TW','X','','','',''],
+        ['10','Làm sạch/khai thác CSDL quốc gia, chuyên ngành trọng yếu','KL 186-KL/TW','','{auto:csdlUseRate}','', 'Chưa rõ thời hạn', 'Hỗ trợ tích hợp'],
+        ['12','100% hồ sơ/tài liệu phát sinh xử lý điện tử; số hoá ≥30% tài liệu lịch sử','CV ...-CV/ĐU','', '{auto:attachRate}','', '', ''],
+        ['25','Chương trình nâng cao kỹ năng số cho người dân/cán bộ','GM .../GM/ĐU','X','','','','']
+      ]},
+      { no:4, title:'Biểu 4 – Đối tượng chịu tác động khi sắp xếp bộ máy', cols:[
+        'TT','Đối tượng','Số lượng (người)','Đã nộp hồ sơ','Có QĐ nghỉ việc','Có QĐ chi trả chế độ','Khó khăn','Đề xuất'
+      ], rows:[
+        ['1','Cán bộ, công chức, viên chức (tinh giản NĐ 178, 67)','<input type="number" value="12">','<input type="number" value="12">','<input type="number" value="12">','<input type="number" value="12">','',''],
+        ['2','Người hoạt động không chuyên trách (NĐ 154)','<input type="number" value="32">','<input type="number" value="32">','<input type="number" value="32">','<input type="number" value="7">','','']
+      ]},
+      { no:5, title:'Biểu 5 – Điều kiện, hạ tầng phục vụ chuyển đổi số', cols:[
+        'TT','Nội dung','Số lượng đã đáp ứng','Số lượng chưa đáp ứng','Ghi chú/Đề xuất'
+      ], rows:[
+        ['1','Trụ sở làm việc','1','0','Đảm bảo cho vận hành 2 cấp'],
+        ['2','Máy vi tính (cấu hình đủ)','40','0','Cần bổ sung theo tăng biên chế'],
+        ['4','Máy scan phục vụ số hoá','0','2','Ưu tiên bộ phận văn thư lưu trữ'],
+        ['5','Đường truyền Internet','1','0','Ổn định, tốc độ cao'],
+        ['10','Sóng viễn thông','15/16 thôn','1/16 thôn','Phối hợp nhà mạng phủ sóng'],
+        ['12','Nhà công vụ cho cán bộ','0','1','Ưu tiên cán bộ xa nhà']
+      ]},
+      { no:6, title:'Biểu 6 – Cấp chữ ký số/chứng thư số', cols:[
+        'TT','Đối tượng','Tổ chức – Số phải cấp','Tổ chức – Số chưa cấp','Cá nhân lãnh đạo – Số phải cấp','Cá nhân lãnh đạo – Số chưa cấp','Khó khăn','Đề xuất'
+      ], rows:[
+        ['1','Cấp chữ ký số','1','0','21','0','',''],
+        ['2','Cấp chứng thư số','1','0','21','0','','']
+      ]},
+      { no:7, title:'Biểu 7 – Số hoá tài liệu', cols:[
+        'TT','Cơ quan/nhóm tài liệu','Số cần số hoá','Đã số hoá – “đúng, đủ, sạch, sống”','Đã số hoá – Chưa đạt chuẩn','Đã đồng bộ liên thông','Khó khăn','Đề xuất'
+      ], rows:[
+        ['1','Tài liệu công việc phát sinh từ 01/7/2025','100%','{auto:attachRate}%','{auto:100-attachRate}%','{auto:attachRate}%','',''],
+        ['2','Tài liệu lưu trữ lịch sử (3 xã cũ)','≥30%','{auto:archiveScanRate}%','{auto:100-archiveScanRate}%','0%','Khối lượng rất lớn','Cần HĐ thuê số hoá']
+      ]},
+      { no:8, title:'Biểu 8 – Phần mềm DVCTT & tác nghiệp', cols:[
+        'TT','Tên phần mềm','Cấp tỉnh','Cấp xã','Khó khăn','Đề xuất'
+      ], rows:[
+        ['1','Hệ thống TTHC/Một cửa điện tử','Báo cáo tỉnh','Vận hành thông suốt','',''],
+        ['2','Phần mềm chuyên ngành Đất đai','Báo cáo tỉnh','Vận hành thông suốt','',''],
+        ['3','Phần mềm chuyên ngành Hộ tịch','Báo cáo tỉnh','Vận hành thông suốt','','']
+      ]},
+      { no:9, title:'Biểu 9 – Khó khăn & giải pháp nâng cao chất lượng phần mềm', cols:[
+        'TT','Tên phần mềm','Phục vụ TTHC (ghi rõ)','Khó khăn – Cấu hình TW','Khó khăn – Cấu hình Tỉnh','Đề xuất'
+      ], rows:[
+        ['1','Chuyên ngành Đất đai','Chuyển tiếp hồ sơ đất đai huyện→xã','','Việc chuyển tiếp chưa đồng bộ','Liên thông kỹ thuật'],
+        ['2','CSDL quốc gia về Dân cư','Hộ tịch, định danh, DVCTT','','Khai thác còn hạn chế ({auto:csdlUseRate}%)','Kết nối chia sẻ dữ liệu'],
+        ['3','Chuyên ngành Hộ tịch','TTHC tư pháp (hộ tịch)','','Lỗi ban đầu gây 12 hồ sơ trễ','Hoàn thiện phần mềm']
+      ]},
+      { no:10, title:'Biểu 10 – Bố trí cán bộ vận hành chính quyền hai cấp', cols:[
+        'TT','Xã/Phường','Lĩnh vực','Số cần thiết','Đã bố trí – đạt','Đã bố trí – chưa đạt','Khó khăn','Đề xuất'
+      ], rows:[
+        ['1','{auto:unit}','Tổng cộng (định biên/thiếu)','{auto:staffQuota}','{auto:staffActual}','{auto:staffQuotaMinusActual}','','Bổ sung biên chế'],
+        ['2','{auto:unit}','Địa chính – NN – XD – MT','9','7','2','','Bồi dưỡng nghiệp vụ'],
+        ['3','{auto:unit}','Tài chính – Kế toán','4','3','1','','Tuyển bổ sung'],
+        ['4','{auto:unit}','CNTT/Chuyển đổi số','2','1','1','Năng lực CNTT chưa đồng đều','Tập huấn chuyên sâu']
+      ]},
+      { no:11, title:'Biểu 11 – TTHC vướng mắc khi vận hành 2 cấp', cols:[
+        'TT','Lĩnh vực','Số TTHC – Toàn trình','Số TTHC – Một phần','Số TTHC – Hồ sơ giấy','Số TTHC chưa thông suốt – Toàn trình','Số TTHC chưa thông suốt – Một phần','Tồn tại, khó khăn','Nguyên nhân','Đề xuất'
+      ], rows:[
+        ['1','Đất đai, tài nguyên','<input type="number" value="8">','<input type="number" value="5">','<input type="number" value="0">','<input type="number" value="2">','<input type="number" value="1">','Chuyển tiếp chưa đồng bộ','Kỹ thuật/liên thông','Chuẩn hoá quy trình'],
+        ['2','Tư pháp (Hộ tịch)','<input type="number" value="6">','<input type="number" value="3">','<input type="number" value="0">','<input type="number" value="1">','<input type="number" value="0">','Lỗi phần mềm ban đầu','Kỹ thuật','Hoàn thiện PM'],
+        ['3','Niêm yết TTHC, phân biệt DVCTT','<input type="number" value="10">','<input type="number" value="4">','<input type="number" value="2">','<input type="number" value="1">','<input type="number" value="1">','Trực quan chưa cao','Tổ chức thực hiện','Chuẩn hoá niêm yết']
+      ]}
+    ];
+
+    function makeTable(def){
+      const tableId = 'tbl_'+def.no;
+      let thead = '<thead><tr>' + def.cols.map(c=>'<th>'+c+'</th>').join('') + '</tr></thead>';
+      let rows = def.rows.map(r=>{
+        return '<tr>' + r.map(cell=>{
+          if(typeof cell === 'string' && cell.startsWith('{auto:')){
+            return '<td data-auto="'+cell.slice(6,-1)+'"></td>';
+          }
+          return '<td>'+cell+'</td>';
+        }).join('') + '</tr>';
+      }).join('');
+      const caption = `<div class="toolbar">
+          <span class="tag">Biểu ${def.no}</span>
+          <button class="btn secondary" onclick="exportTableToExcel('${tableId}','Bieu_${def.no}.xls')">Tải Excel Biểu ${def.no}</button>
+        </div>`;
+      return `<div class="panel">
+        ${caption}
+        <div style="overflow:auto;max-height:55vh">
+          <table id="${tableId}" data-excel="Bieu_${def.no}.xls">
+            ${thead}
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+        <div class="foot">QB: 0354047552-Ghi chú: Số liệu trong Biểu ${def.no} có liên kết từ "Thông tin chung" (ô đánh dấu tự động).</div>
+      </div>`;
+    }
+
+    function buildUI(){
+      const tabs = document.getElementById('tabs');
+      const panels = document.getElementById('panels');
+      tabs.innerHTML = '';
+      panels.innerHTML = '';
+      BIU.forEach((b,i)=>{
+        const t = document.createElement('div');
+        t.className = 'tab'+(i===0?' active':'');
+        t.textContent = 'Biểu '+b.no;
+        t.title = b.title;
+        t.onclick = ()=>activateTab(i);
+        tabs.appendChild(t);
+
+        const wrap = document.createElement('div');
+        wrap.id = 'panel_'+i;
+        wrap.style.display = (i===0)?'block':'none';
+        wrap.innerHTML = '<h3 style="margin:6px 0 10px">'+b.title+'</h3>'+makeTable(b);
+        panels.appendChild(wrap);
+      });
+    }
+
+    function activateTab(idx){
+      document.querySelectorAll('.tab').forEach((el,i)=>{
+        el.classList.toggle('active', i===idx);
+      });
+      document.querySelectorAll('[id^="panel_"]').forEach((el,i)=>{
+        el.style.display = (i===idx)?'block':'none';
+      });
+    }
+
+    function recalcAll(){
+      const unit = byId('unitName').value || '';
+      const quota = safeNum(byId('staffQuota').value);
+      const actual = safeNum(byId('staffActual').value);
+      const tthcTotal = safeNum(byId('tthcTotal').value);
+      const tthcResolved = safeNum(byId('tthcResolved').value);
+      const tthcEarly = safeNum(byId('tthcEarly').value);
+      const epay = safeNum(byId('epay').value);
+      const csdlCases = safeNum(byId('csdlDcCases').value);
+      const attachRate = safeNum(byId('attachRate').value)/100;
+      const archiveScanRate = safeNum(byId('archiveScanRate').value)/100;
+
+      // KPIs
+      const solveRate = percent(tthcResolved, tthcTotal);
+      const ontimeRate = percent(tthcEarly, tthcResolved);
+      const epayRate = percent(epay, tthcTotal);
+      const staffRate = percent(actual, quota);
+      const csdlUseRate = percent(csdlCases, Math.max(tthcTotal,1)); // proxy
+      // Update header pills
+      byId('kpiSolve').textContent = fmtPct(solveRate);
+      byId('kpiOnTime').textContent = fmtPct(ontimeRate);
+      byId('kpiEpay').textContent = fmtPct(epayRate);
+      byId('kpiStaff').textContent = fmtPct(staffRate);
+
+      // Auto-calc cells
+      document.querySelectorAll('[data-auto]').forEach(td=>{
+        const key = td.getAttribute('data-auto');
+        let val = '';
+        switch(key){
+          case 'solveRate': val = Math.round(solveRate*10000)/100; break;
+          case 'staffRate': val = Math.round(staffRate*10000)/100; break;
+          case 'csdlUseRate': val = Math.round(csdlUseRate*10000)/100; break;
+          case 'attachRate': val = Math.round(attachRate*10000)/100; break;
+          case '100-attachRate': val = Math.round((1-attachRate)*10000)/100; break;
+          case 'archiveScanRate': val = Math.round(archiveScanRate*10000)/100; break;
+          case '100-archiveScanRate': val = Math.round((1-archiveScanRate)*10000)/100; break;
+          case 'unit': val = unit; break;
+          case 'staffQuota': val = quota; break;
+          case 'staffActual': val = actual; break;
+          case 'staffQuotaMinusActual': val = Math.max(quota-actual,0); break;
+          default: val = '';
+        }
+        td.textContent = (typeof val === 'number') ? (val + (key.includes('Rate')||key.includes('100-')?'%':'')) : val;
+      });
+    }
+
+    // Build UI and recalc
+    buildUI();
+    recalcAll();
+  </script>
+</body>
+</html>
